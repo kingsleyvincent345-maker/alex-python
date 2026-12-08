@@ -1,0 +1,10 @@
+# personal Introduction
+full_name = "kingsley sopuru Alexander"
+age = 18
+occupation = "student"
+favourite_colour = "black"
+
+print("My full name is", full_name)
+print("I am", age,"years old")
+print("I am a", occupation)
+print("My favourite colour is" , favourite_colour)

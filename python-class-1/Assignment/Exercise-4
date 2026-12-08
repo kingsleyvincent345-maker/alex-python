@@ -1,0 +1,12 @@
+# five variables
+name = "xanda"
+age = 23
+height = 4.9
+is_me = True
+fruits = ["Apple", "Mango", "Orange",]
+
+print(type(name))
+print(type(age))
+print(type(height))
+print(type(is_me))
+print(type(fruits))
